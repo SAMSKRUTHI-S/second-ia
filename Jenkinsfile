@@ -3,7 +3,7 @@ pipeline {
 
     tools {
         // These names must exactly match Manage Jenkins -> Tools.
-        jdk 'JDK 25'
+        jdk 'jdk-25'
         maven 'Maven3'
     }
 
